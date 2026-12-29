@@ -135,6 +135,7 @@ Monitor, debug, and route LLM traffic in production.
 | [LiteLLM](https://github.com/BerriAI/litellm) | BerriAI | Gateway | Unified API proxy for 100+ LLM providers with load balancing, spend tracking, and caching |
 | [Langfuse](https://github.com/langfuse/langfuse) | Langfuse | Observability | Open-source LLM engineering platform with tracing, prompt management, and evaluations |
 | [Helicone](https://github.com/Helicone/helicone) | Helicone | Observability | LLM observability with request logging, cost tracking, and prompt analytics |
+| [NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi) | NeoMundi | Observability | Compare n8n mission manifests and follow individual model observations to their measurement receipts. |
 | [OpenLLMetry](https://github.com/traceloop/openllmetry) | Traceloop | Observability | OpenTelemetry-based tracing for LLMs, integrates with Datadog, Honeycomb, Grafana |
 | [Logfire](https://github.com/pydantic/logfire) | Pydantic | Observability | Python-native observability with OpenTelemetry, excellent FastAPI/Pydantic integration |
 
